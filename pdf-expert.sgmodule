@@ -4,7 +4,7 @@
 # 原合集没有 PDF Expert 规则；本模块取自 Apocalypsor/Rules。
 
 [Script]
-pdfexpert = type=http-response, pattern=^https:\/\/license\.pdfexpert\.com\/api\/.*\/(documents|pdfexpert6)\/subscription\/(refresh$|check$), script-path=scripts/pdfexpert.js, requires-body=true, max-size=-1, timeout=60
+pdfexpert = type=http-response, pattern=^https:\/\/license\.pdfexpert\.com\/api\/.*\/(documents|pdfexpert6)\/subscription\/(refresh$|check$), script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/pdfexpert.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND% license.pdfexpert.com

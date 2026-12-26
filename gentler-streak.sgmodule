@@ -5,9 +5,9 @@
 # 注意：Reheji.js 是 RevenueCat 系列多个应用共用的脚本；Gentler Streak 的映射含在脚本内。
 
 [Script]
-Revenuecat_1 = type=http-response,engine=webview,script-path=scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,requires-body=true,timeout=10,script-update-interval=0,enable=true
+Revenuecat_1 = type=http-response,engine=webview,script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,requires-body=true,timeout=10,script-update-interval=0,enable=true
 
-Revenuecat_2 = type=http-request,engine=webview,script-path=scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,timeout=10,script-update-interval=0,enable=true
+Revenuecat_2 = type=http-request,engine=webview,script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,timeout=10,script-update-interval=0,enable=true
 
 [MITM]
 hostname = %APPEND% api.revenuecat.com, api.rc-backup.com

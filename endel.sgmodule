@@ -4,7 +4,7 @@
 # 脚本原样保存自 chxm1023/Rewrite @ 6f2f319c005ff1ab3eb434ff34849e019269a662
 
 [Script]
-Endel = type=http-response, pattern=^https?:\/\/api-production\.endel\.io\/v\d\/call, script-path=scripts/Endel.js, requires-body=true, max-size=-1, timeout=60
+Endel = type=http-response, pattern=^https?:\/\/api-production\.endel\.io\/v\d\/call, script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/Endel.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND% api-production.endel.io

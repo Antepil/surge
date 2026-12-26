@@ -4,7 +4,7 @@
 # 脚本原样保存自 chxm1023/Rewrite @ 6f2f319c005ff1ab3eb434ff34849e019269a662
 
 [Script]
-jijianhuilv = type=http-response, pattern=^https?:\/\/(xremit\.xcurrency|explorer.tratao)\.com\/api\/client\/xtool\/vip, script-path=scripts/jijianhuilv.js, requires-body=true, max-size=-1, timeout=60
+jijianhuilv = type=http-response, pattern=^https?:\/\/(xremit\.xcurrency|explorer.tratao)\.com\/api\/client\/xtool\/vip, script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/jijianhuilv.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND% xremit.xcurrency.com, explorer.tratao.com

@@ -4,7 +4,7 @@
 # 脚本原样保存自 chxm1023/Rewrite @ 6f2f319c005ff1ab3eb434ff34849e019269a662
 
 [Script]
-Cb = type=http-response, pattern=^https?:\/\/cubox\.(pro|cc)\/.+\/api\/userInfo, script-path=scripts/Cb.js, requires-body=true, max-size=-1, timeout=60
+Cb = type=http-response, pattern=^https?:\/\/cubox\.(pro|cc)\/.+\/api\/userInfo, script-path=https://raw.githubusercontent.com/Antepil/surge/main/scripts/Cb.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND% cubox.pro, cubox.cc
