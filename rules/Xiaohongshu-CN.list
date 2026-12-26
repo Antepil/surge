@@ -7,3 +7,15 @@ DOMAIN-SUFFIX,xhscdn.net,extended-matching
 DOMAIN-SUFFIX,xhslink.com,extended-matching
 DOMAIN-SUFFIX,xhsrcdn.com,extended-matching
 DOMAIN-SUFFIX,xiaohongshu.com,extended-matching
+
+# Additional domains from public filing records (historical entries included)
+# https://www.51miit.com/details/539e92bbe4324ef3ba239b613aa199d8/
+DOMAIN-SUFFIX,xhslink.cn,extended-matching
+DOMAIN-SUFFIX,xhsurl.com,extended-matching
+DOMAIN-SUFFIX,xiaohongshu.net,extended-matching
+DOMAIN-SUFFIX,xingin.net,extended-matching
+DOMAIN-SUFFIX,rl.ink,extended-matching
+DOMAIN-SUFFIX,cdnxhs.com,extended-matching
+DOMAIN-SUFFIX,xingludalogistics.com,extended-matching
+# https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt (ownership unconfirmed)
+DOMAIN-SUFFIX,xiaohongshu-mycdn.com,extended-matching
