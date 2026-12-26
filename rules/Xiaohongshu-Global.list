@@ -2,3 +2,5 @@
 DOMAIN-SUFFIX,rednote.com.my
 DOMAIN-SUFFIX,rednote.com
 DOMAIN-SUFFIX,rednotecdn.com
+# Observed on rednote web and mobile clients
+DOMAIN-SUFFIX,rnote.com
