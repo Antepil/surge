@@ -1,0 +1,10 @@
+#!name=PDF Expert
+#!desc=PDF Expert 独立社区脚本模块
+# 独立来源：Apocalypsor/Rules @ 80adaf21973a4cb5552e5952b5fe22a1d1dcc6d5
+# 原合集没有 PDF Expert 规则；本模块取自 Apocalypsor/Rules。
+
+[Script]
+pdfexpert = type=http-response, pattern=^https:\/\/license\.pdfexpert\.com\/api\/.*\/(documents|pdfexpert6)\/subscription\/(refresh$|check$), script-path=scripts/pdfexpert.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% license.pdfexpert.com

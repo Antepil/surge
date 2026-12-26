@@ -1,0 +1,13 @@
+#!name=Gentler Streak (RevenueCat)
+#!desc=Gentler Streak 使用的 RevenueCat 共享规则
+# 模块规则来源：chxm1023/Script_X @ 4b1c7bdc209bff68339f5f7f0dc64b25e228f825
+# 脚本原样保存自 chxm1023/Rewrite @ 6f2f319c005ff1ab3eb434ff34849e019269a662
+# 注意：Reheji.js 是 RevenueCat 系列多个应用共用的脚本；Gentler Streak 的映射含在脚本内。
+
+[Script]
+Revenuecat_1 = type=http-response,engine=webview,script-path=scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,requires-body=true,timeout=10,script-update-interval=0,enable=true
+
+Revenuecat_2 = type=http-request,engine=webview,script-path=scripts/Reheji.js,pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),max-size=0,timeout=10,script-update-interval=0,enable=true
+
+[MITM]
+hostname = %APPEND% api.revenuecat.com, api.rc-backup.com
