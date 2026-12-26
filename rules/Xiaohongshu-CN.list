@@ -1,9 +1,9 @@
 # Source: https://github.com/v2fly/domain-list-community/blob/master/data/xiaohongshu
-DOMAIN-SUFFIX,askdiandian.com
-DOMAIN-SUFFIX,diandianlife.top
-DOMAIN-SUFFIX,redelight.cn
-DOMAIN-SUFFIX,xhscdn.com
-DOMAIN-SUFFIX,xhscdn.net
-DOMAIN-SUFFIX,xhslink.com
-DOMAIN-SUFFIX,xhsrcdn.com
-DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,askdiandian.com,extended-matching
+DOMAIN-SUFFIX,diandianlife.top,extended-matching
+DOMAIN-SUFFIX,redelight.cn,extended-matching
+DOMAIN-SUFFIX,xhscdn.com,extended-matching
+DOMAIN-SUFFIX,xhscdn.net,extended-matching
+DOMAIN-SUFFIX,xhslink.com,extended-matching
+DOMAIN-SUFFIX,xhsrcdn.com,extended-matching
+DOMAIN-SUFFIX,xiaohongshu.com,extended-matching
