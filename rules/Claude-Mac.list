@@ -1,0 +1,4 @@
+# Claude desktop and CLI process names on macOS
+PROCESS-NAME,Claude
+PROCESS-NAME,"Claude Helper"
+PROCESS-NAME,claude

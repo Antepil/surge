@@ -1,0 +1,8 @@
+# Claude list used by the legacy iPhone profile
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Claude/Claude.list
+DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+# https://trust.anthropic.com/subprocessors
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,api3.siftscience.com
