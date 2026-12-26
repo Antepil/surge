@@ -1,5 +1,6 @@
 #!name=WPS Office
 #!desc=WPS Office 的 Surge HTTP 响应脚本模块
+#!category=antep
 # 模块规则来源：chxm1023/Script_X @ 4b1c7bdc209bff68339f5f7f0dc64b25e228f825
 # 脚本原样保存自 chxm1023/Rewrite @ 6f2f319c005ff1ab3eb434ff34849e019269a662
 
