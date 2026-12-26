@@ -3,3 +3,7 @@
 # https://tailscale.com/docs/concepts/tailnet-name
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,ts.net
+
+# Legacy log endpoint used by older Tailscale clients
+# https://github.com/tailscale/tailscale/pull/14398
+DOMAIN-SUFFIX,tailscale.io
