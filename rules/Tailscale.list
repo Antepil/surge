@@ -1,0 +1,5 @@
+# Tailscale service domains and tailnet DNS namespace
+# https://tailscale.com/docs/reference/faq/firewall-ports
+# https://tailscale.com/docs/concepts/tailnet-name
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,ts.net
