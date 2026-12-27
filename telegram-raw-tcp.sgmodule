@@ -1,0 +1,12 @@
+#!name=Telegram TCP 兼容性
+#!desc=对 Telegram Desktop 的 5 个内置 IPv4 数据中心地址（TCP 443）跳过协议嗅探，沿用当前分流。
+#!category=网络优化
+#!version=1.0.0
+#!homepage=https://github.com/Antepil/surge/blob/main/telegram-raw-tcp.sgmodule
+
+# 功能参考：https://son.zhiaon.top/p/telegram-5
+# 端点来源：https://github.com/telegramdesktop/tdesktop/blob/master/Telegram/SourceFiles/mtproto/mtproto_dc_options.cpp
+# 范围核对：https://core.telegram.org/resources/cidr.txt
+
+[General]
+always-raw-tcp-hosts = %APPEND% 149.154.175.50:443, 149.154.167.51:443, 149.154.175.100:443, 149.154.167.91:443, 149.154.171.5:443
