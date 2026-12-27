@@ -1,0 +1,6 @@
+# Exact hostnames for the Google STUN probes and their numbered alternatives.
+stun.l.google.com
+stun1.l.google.com
+stun2.l.google.com
+stun3.l.google.com
+stun4.l.google.com
