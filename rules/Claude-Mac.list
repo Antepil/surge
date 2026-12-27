@@ -1,4 +1,7 @@
 # Claude desktop and CLI process names on macOS
 PROCESS-NAME,Claude
 PROCESS-NAME,"Claude Helper"
+PROCESS-NAME,"Claude Helper (Renderer)"
+PROCESS-NAME,"Claude Helper (Plugin)"
+PROCESS-NAME,"Claude Helper (GPU)"
 PROCESS-NAME,claude
