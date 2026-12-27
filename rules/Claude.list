@@ -1,7 +1,11 @@
 # Claude domains and service endpoints
+# https://code.claude.com/docs/en/desktop#network-access-requirements
+# Surge applies extended-matching to this entire set, including when the target is an IP.
+DOMAIN-SUFFIX,claude.app,extended-matching
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claude.site
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN,challenges.cloudflare.com
 DOMAIN-SUFFIX,statsigapi.net
 # https://github.com/Repcz/Tool/blob/X/Surge/Rules/Claude.list
