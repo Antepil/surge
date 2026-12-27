@@ -1,5 +1,5 @@
 # 规则名称: PayPal
-# 规则统计: 248
+# 规则统计: 251
 
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
@@ -249,3 +249,6 @@ DOMAIN-SUFFIX,xoomcom.com
 DOMAIN-SUFFIX,易付通.cn
 USER-AGENT,PayPal*
 DOMAIN,edge.paypal-ads.com
+DOMAIN,paypal-api.arkoselabs.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,paypal-mktg.com
